@@ -1,0 +1,1 @@
+* Look into pa11y - https://github.com/pa11y/pa11y - for automated accessibility testing.
